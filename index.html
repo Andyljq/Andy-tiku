@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Andy题库</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">Andy题库</div>
+      <div id="user-area"></div>
+    </header>
+
+    <main class="grid">
+      <aside class="card sidebar">
+        <div class="sidebar-head">
+          <strong>学科分类</strong>
+          <button id="add-cat-btn" class="btn ghost">添加</button>
+        </div>
+        <div id="categories"></div>
+        <div class="small">注：登录后可管理分类</div>
+      </aside>
+
+      <section>
+        <div class="card topbar">
+          <div>
+            <h3 style="margin:0">错题列表</h3>
+            <div class="small">按分类查看、上传并管理你的错题</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <button id="upload-btn" class="btn">上传错题</button>
+            <button id="login-btn" class="btn ghost">登录 / 注册</button>
+          </div>
+        </div>
+
+        <div id="question-list" class="card" style="margin-top:12px"></div>
+      </section>
+    </main>
+
+    <!-- modals -->
+    <div id="modal" class="modal hidden"></div>
+
+    <footer style="text-align:center;margin-top:24px;color:#888;font-size:13px">
+      Andy题库 • 演示版
+    </footer>
+  </div>
+
+  <script>
+    const API_BASE = 'http://localhost:4000/api';
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "users": [],
+  "categories": [
+    {
+      "id": "c-math",
+      "name": "数学",
+      "created_at": "2025-10-16T00:00:00Z"
+    },
+    {
+      "id": "c-chinese",
+      "name": "语文",
+      "created_at": "2025-10-16T00:00:00Z"
+    },
+    {
+      "id": "c-english",
+      "name": "英语",
+      "created_at": "2025-10-16T00:00:00Z"
+    }
+  ],
+  "questions": []
+}
